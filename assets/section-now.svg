@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="now">
+  <text x="0" y="40" style="font: 600 14px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #FF6B35;">01</text>
+  <text x="40" y="40" style="font: 700 24px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #8B949E; letter-spacing: -.3px;">now</text>
+  <line x1="172" y1="33" x2="1200" y2="33" stroke="#8B949E" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 6"/>
+  
+</svg>

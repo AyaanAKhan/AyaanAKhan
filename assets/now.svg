@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="314" viewBox="0 0 1200 314" role="img" aria-label="Now: building BlastRadius, shipped SNIFF, studying Computer Engineering at NJIT until May 2027, looking for 2027 new-grad software engineering roles in NY/NJ.">
+<defs>
+  <style>
+    .m { font: 400 16px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; white-space: pre; }
+    .ln { opacity: 0; animation: in .35s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .caret { animation: blink 1.05s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <clipPath id="f"><rect width="1200" height="314" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#f)">
+  <rect width="1200" height="314" fill="#0E131A"/>
+  <rect width="1200" height="44" fill="#0B1017"/>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#1D2633"/>
+  <circle cx="30" cy="22" r="6" fill="#FF5F57"/>
+  <circle cx="52" cy="22" r="6" fill="#FEBC2E"/>
+  <circle cx="74" cy="22" r="6" fill="#28C840"/>
+  <text x="600.0" y="27" text-anchor="middle" style="font: 500 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;">now.txt  <tspan fill="#3A4452">/  updated Dec 2026</tspan></text>
+  <g class="ln" style="animation-delay:.2s"><text x="36" y="86" class="m"><tspan fill="#3FB950">ayaan@njit</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#4FD1C5">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#E6EDF3">cat now.txt</tspan></text></g><g class="ln" style="animation-delay:0.65s"><text x="36" y="120" class="m"><tspan fill="#FF6B35">building    </tspan><tspan fill="#E6EDF3" xml:space="preserve">BlastRadius: which files in a pull request deserve review first, and why</tspan></text></g><g class="ln" style="animation-delay:0.97s"><text x="36" y="154" class="m"><tspan fill="#FF6B35">shipped     </tspan><tspan fill="#E6EDF3" xml:space="preserve">SNIFF: a 3.4 KB on-device model that tells a gas leak from a hot shower</tspan></text></g><g class="ln" style="animation-delay:1.29s"><text x="36" y="188" class="m"><tspan fill="#FF6B35">studying    </tspan><tspan fill="#E6EDF3" xml:space="preserve">B.S. Computer Engineering at NJIT, graduating May 2027</tspan></text></g><g class="ln" style="animation-delay:1.61s"><text x="36" y="222" class="m"><tspan fill="#FF6B35">worked at   </tspan><tspan fill="#E6EDF3" xml:space="preserve">iQ4 (backend)  /  Hexaware (data science)  /  NJIT ML research</tspan></text></g><g class="ln" style="animation-delay:1.93s"><text x="36" y="256" class="m"><tspan fill="#FF6B35">looking for </tspan><tspan fill="#E6EDF3" xml:space="preserve">2027 new-grad SWE: backend, ML infra, data, systems. NY/NJ</tspan></text></g><g class="ln" style="animation-delay:2.25s"><text x="36" y="290" class="m"><tspan fill="#3FB950">ayaan@njit</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#4FD1C5">~</tspan><tspan fill="#8B949E">$ </tspan><tspan class="caret" fill="#E6EDF3">&#9608;</tspan></text></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="313" rx="16" fill="none" stroke="#1D2633"/>
+</svg>

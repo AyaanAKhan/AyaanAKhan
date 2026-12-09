@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Ayaan Khan. Backend, ML infrastructure and systems engineer. Computer Engineering at NJIT, class of 2027.">
+<defs>
+  <pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#3A4452" opacity="0.35"/>
+  </pattern>
+  <radialGradient id="glow" cx="905" cy="212" r="260" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FF6B35" stop-opacity=".22"/>
+    <stop offset=".55" stop-color="#FF6B35" stop-opacity=".04"/>
+    <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fadeL" x1="0" x2="1">
+    <stop offset="0" stop-color="#0A0E14" stop-opacity="1"/>
+    <stop offset=".55" stop-color="#0A0E14" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#0A0E14" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="nameGrad" x1="0" x2="1">
+    <stop offset="0" stop-color="#E6EDF3"/>
+    <stop offset="1" stop-color="#C9D1D9"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1200" height="420" rx="18"/></clipPath>
+  <style>
+    .lbl { font: 500 12px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E; letter-spacing: .3px; }
+    .wave { transform-box: fill-box; transform-origin: center; animation: wave 3.6s linear infinite; }
+    .w2 { animation-delay: 1.8s; }
+    @keyframes wave {
+      0%   { transform: scale(.03); opacity: .9; }
+      75%  { opacity: .35; }
+      100% { transform: scale(1); opacity: 0; }
+    }
+    .node { transform-box: fill-box; transform-origin: center; animation: hit 1.8s ease-out infinite; opacity: .55; }
+    @keyframes hit {
+      0%   { opacity: 1; }
+      35%  { opacity: .55; }
+      100% { opacity: .55; }
+    }
+    .core { transform-box: fill-box; transform-origin: center; animation: core 1.8s ease-in-out infinite; }
+    @keyframes core { 0%,100% { transform: scale(1); } 12% { transform: scale(1.35); } }
+    .spin { transform-origin: 905px 212px; animation: spin 60s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .caret { animation: blink 1.05s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .live { transform-box: fill-box; transform-origin: center; animation: live 2s ease-out infinite; }
+    @keyframes live { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+    .rise { opacity: 0; animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  </style>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="#0A0E14"/>
+  <rect width="1200" height="420" fill="url(#g)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+
+  <!-- blast radius -->
+  <g class="spin">
+    <circle cx="905" cy="212" r="178" fill="none" stroke="#1D2633" stroke-width="1" stroke-dasharray="2 7"/>
+    <circle cx="905" cy="212" r="110" fill="none" stroke="#1D2633" stroke-width="1" stroke-dasharray="2 7"/>
+  </g>
+  <circle cx="905" cy="212" r="53" fill="none" stroke="#1D2633" stroke-width="1"/>
+  <line x1="962.3" y1="171.8" x2="857.1" y2="80.4" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="962.3" y1="171.8" x2="881.8" y2="269.5" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="881.8" y1="269.5" x2="955.7" y2="307.4" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="955.7" y1="307.4" x2="1034.9" y2="287.0" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="808.4" y1="186.1" x2="762.1" y2="294.5" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="846.0" y1="314.2" x2="955.7" y2="307.4" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="759.5" y1="128.0" x2="808.4" y2="186.1" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="961.4" y1="57.0" x2="857.1" y2="80.4" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="1034.9" y1="287.0" x2="962.3" y2="171.8" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="846.0" y1="314.2" x2="762.1" y2="294.5" stroke="#3A4452" stroke-width="1" opacity=".55"/><line x1="905" y1="212" x2="962.3" y2="171.8" stroke="#FF6B35" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="808.4" y2="186.1" stroke="#4FD1C5" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="846.0" y2="314.2" stroke="#FF6B35" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="1034.9" y2="287.0" stroke="#4FD1C5" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="857.1" y2="80.4" stroke="#A78BFA" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="955.7" y2="307.4" stroke="#A78BFA" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="762.1" y2="294.5" stroke="#4FD1C5" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="961.4" y2="57.0" stroke="#FF6B35" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="759.5" y2="128.0" stroke="#A78BFA" stroke-width="1" opacity=".18"/><line x1="905" y1="212" x2="881.8" y2="269.5" stroke="#4FD1C5" stroke-width="1" opacity=".18"/>
+  <circle class="wave" cx="905" cy="212" r="178" fill="none" stroke="#FF6B35" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+  <circle class="wave w2" cx="905" cy="212" r="178" fill="none" stroke="#FF6B35" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+  
+    <g class="node" style="animation-delay:1.42s">
+      <circle cx="962.3" cy="171.8" r="9" fill="#FF6B35" opacity=".16"/>
+      <circle cx="962.3" cy="171.8" r="4" fill="#FF6B35"/>
+      <text x="974.3" y="175.8" text-anchor="start" class="lbl">C++</text>
+    </g>
+    <g class="node" style="animation-delay:0.22s">
+      <circle cx="808.4" cy="186.1" r="9" fill="#4FD1C5" opacity=".16"/>
+      <circle cx="808.4" cy="186.1" r="4" fill="#4FD1C5"/>
+      <text x="796.4" y="190.1" text-anchor="end" class="lbl">FastAPI</text>
+    </g>
+    <g class="node" style="animation-delay:0.59s">
+      <circle cx="846.0" cy="314.2" r="9" fill="#FF6B35" opacity=".16"/>
+      <circle cx="846.0" cy="314.2" r="4" fill="#FF6B35"/>
+      <text x="834.0" y="318.2" text-anchor="end" class="lbl">Redis</text>
+    </g>
+    <g class="node" style="animation-delay:1.23s">
+      <circle cx="1034.9" cy="287.0" r="9" fill="#4FD1C5" opacity=".16"/>
+      <circle cx="1034.9" cy="287.0" r="4" fill="#4FD1C5"/>
+      <text x="1046.9" y="291.0" text-anchor="start" class="lbl">PostgreSQL</text>
+    </g>
+    <g class="node" style="animation-delay:1.03s">
+      <circle cx="857.1" cy="80.4" r="9" fill="#A78BFA" opacity=".16"/>
+      <circle cx="857.1" cy="80.4" r="4" fill="#A78BFA"/>
+      <text x="845.1" y="84.4" text-anchor="end" class="lbl">TypeScript</text>
+    </g>
+    <g class="node" style="animation-delay:0.38s">
+      <circle cx="955.7" cy="307.4" r="9" fill="#A78BFA" opacity=".16"/>
+      <circle cx="955.7" cy="307.4" r="4" fill="#A78BFA"/>
+      <text x="967.7" y="311.4" text-anchor="start" class="lbl">ESP32</text>
+    </g>
+    <g class="node" style="animation-delay:1.54s">
+      <circle cx="762.1" cy="294.5" r="9" fill="#4FD1C5" opacity=".16"/>
+      <circle cx="762.1" cy="294.5" r="4" fill="#4FD1C5"/>
+      <text x="750.1" y="298.5" text-anchor="end" class="lbl">Docker</text>
+    </g>
+    <g class="node" style="animation-delay:1.54s">
+      <circle cx="961.4" cy="57.0" r="9" fill="#FF6B35" opacity=".16"/>
+      <circle cx="961.4" cy="57.0" r="4" fill="#FF6B35"/>
+      <text x="973.4" y="61.0" text-anchor="start" class="lbl">React</text>
+    </g>
+    <g class="node" style="animation-delay:1.60s">
+      <circle cx="759.5" cy="128.0" r="9" fill="#A78BFA" opacity=".16"/>
+      <circle cx="759.5" cy="128.0" r="4" fill="#A78BFA"/>
+      <text x="747.5" y="132.0" text-anchor="end" class="lbl">AWS</text>
+    </g>
+    <g class="node" style="animation-delay:1.25s">
+      <circle cx="881.8" cy="269.5" r="9" fill="#4FD1C5" opacity=".16"/>
+      <circle cx="881.8" cy="269.5" r="4" fill="#4FD1C5"/>
+      <text x="869.8" y="273.5" text-anchor="end" class="lbl">Python</text>
+    </g>
+  <circle cx="905" cy="212" r="16" fill="#FF6B35" opacity=".18"/>
+  <circle class="core" cx="905" cy="212" r="7" fill="#FF6B35"/>
+
+  <!-- left fade so the text always reads -->
+  <rect width="700" height="420" fill="url(#fadeL)"/>
+
+  <!-- identity -->
+  <g class="rise">
+    <text x="64" y="104" style="font: 500 15px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;"><tspan fill="#FF6B35">~/ayaan</tspan> $ whoami<tspan class="caret" fill="#E6EDF3"> &#9608;</tspan></text>
+  </g>
+  <g class="rise" style="animation-delay:.12s">
+    <text x="60" y="186" style="font: 800 76px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; letter-spacing: -2.5px;" fill="url(#nameGrad)">Ayaan Khan</text>
+  </g>
+  <g class="rise" style="animation-delay:.24s">
+    <text x="64" y="232" style="font: 500 22px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #E6EDF3;">I build systems that show their work.</text>
+    <text x="64" y="266" style="font: 400 16px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #8B949E;">Backend, ML infrastructure, data and C++ systems.</text>
+  </g>
+
+  <g class="rise" style="animation-delay:.36s">
+    <rect x="64" y="304" width="254" height="38" rx="19" fill="#0E131A" stroke="#1D2633"/>
+    <circle class="live" cx="86" cy="323" r="5" fill="#3FB950"/>
+    <circle cx="86" cy="323" r="5" fill="#3FB950"/>
+    <text x="102" y="328" style="font: 500 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #E6EDF3;">open to 2027 new-grad SWE</text>
+
+    <rect x="330" y="304" width="206" height="38" rx="19" fill="#0E131A" stroke="#1D2633"/>
+    <text x="352" y="328" style="font: 500 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;"><tspan fill="#4FD1C5">NJIT</tspan> CompE <tspan fill="#3A4452">/</tspan> NY + NJ</text>
+  </g>
+
+  <text x="1172" y="398" text-anchor="end" style="font: 400 11px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #3A4452;">blast_radius(ayaan) &#8594; everything it touches</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="419" rx="18" fill="none" stroke="#1D2633"/>
+</svg>

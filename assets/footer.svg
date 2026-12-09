@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for reading.">
+<defs>
+  <linearGradient id="l" x1="0" x2="1">
+    <stop offset="0" stop-color="#FF6B35" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FF6B35" stop-opacity=".7"/>
+    <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+  </linearGradient>
+  <style>
+    .sweep { animation: sw 4s ease-in-out infinite; }
+    @keyframes sw { 0% { transform: translateX(-700px); } 100% { transform: translateX(700px); } }
+  </style>
+</defs>
+  <line x1="0" y1="30" x2="1200" y2="30" stroke="#8B949E" stroke-opacity=".2"/>
+  <rect class="sweep" x="350" y="29" width="500" height="2" fill="url(#l)"/>
+  <text x="600.0" y="68" text-anchor="middle" style="font: 400 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;">thanks for scrolling <tspan fill="#FF6B35">/</tspan> Newark, NJ <tspan fill="#FF6B35">/</tspan> signal over noise</text>
+</svg>
