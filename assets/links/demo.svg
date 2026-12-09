@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="44" viewBox="0 0 212 44" role="img" aria-label="blastradius demo">
+  <rect x=".5" y=".5" width="211" height="43" rx="22" fill="#0E131A" stroke="#1D2633"/>
+  <g transform="translate(18 12)" fill="none" stroke="#4FD1C5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8.5"/><circle cx="10" cy="10" r="4"/><circle cx="10" cy="10" r=".8" fill="currentColor"/></g>
+  <text x="46" y="27.5" style="font: 500 14px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #E6EDF3;">blastradius demo</text>
+  <text x="192" y="27.5" text-anchor="end" style="font: 500 14px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #3A4452;">&#8599;</text>
+</svg>
