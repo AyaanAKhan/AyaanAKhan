@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="272" viewBox="0 0 600 272" role="img" aria-label="BlastRadius: Turns a pull request into an explainable review order. Parses the diff, follows reverse imports, finds exposed routes and tests, and names uncertainty out loud.">
+<defs>
+  <linearGradient id="edge" x1="0" x2="1">
+    <stop offset="0" stop-color="#FF6B35" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="wash" cx="1" cy="0" r="1">
+    <stop offset="0" stop-color="#FF6B35" stop-opacity=".12"/>
+    <stop offset=".6" stop-color="#FF6B35" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="f"><rect width="600" height="272" rx="16"/></clipPath>
+  <style>
+    .pulse { transform-box: fill-box; transform-origin: center; animation: p 2.4s ease-out infinite; }
+    @keyframes p { 0% { transform: scale(.2); opacity: 1; } 100% { transform: scale(1.15); opacity: 0; } }
+    .scroll { animation: s 2.2s linear infinite; }
+    @keyframes s { to { transform: translateX(30px); } }
+    .hover { animation: h 3.2s ease-in-out infinite; }
+    @keyframes h { 0%,100% { transform: translate(0,0); } 30% { transform: translate(-6px,8px); } 55% { transform: translate(2px,3px); } 70% { transform: translate(-3px,10px); } }
+    .tick { transform-box: fill-box; animation: k 2.1s ease-in-out infinite; }
+    @keyframes k { 0%,100% { opacity: .85; } 50% { opacity: .35; } }
+    .job { animation: j 2.2s cubic-bezier(.5,0,.3,1) infinite; }
+    @keyframes j { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(40px); opacity: 0; } }
+  </style>
+</defs>
+<g clip-path="url(#f)">
+  <rect width="600" height="272" fill="#0E131A"/>
+  <rect width="600" height="272" fill="url(#wash)"/>
+  <rect width="600" height="3" fill="url(#edge)"/>
+  <g transform="translate(32 30)">
+      <circle cx="32" cy="32" r="28" fill="none" stroke="#FF6B35" stroke-opacity=".25"/>
+      <circle cx="32" cy="32" r="18" fill="none" stroke="#FF6B35" stroke-opacity=".45"/>
+      <circle class="pulse" cx="32" cy="32" r="28" fill="none" stroke="#FF6B35" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+      <circle cx="32" cy="32" r="6" fill="#FF6B35"/>
+      <circle cx="52" cy="18" r="3" fill="#FF6B35" opacity=".8"/><circle cx="12" cy="44" r="3" fill="#FF6B35" opacity=".8"/><circle cx="46" cy="50" r="3" fill="#FF6B35" opacity=".8"/></g>
+  <text x="114" y="62" style="font: 700 28px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #E6EDF3; letter-spacing: -.5px;">BlastRadius</text>
+  <text x="114" y="88" style="font: 500 12.5px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #FF6B35;">blastradius</text>
+  <rect x="450.4" y="220" width="117.6" height="28" rx="14" fill="#FF6B35" fill-opacity=".1" stroke="#FF6B35" stroke-opacity=".35"/>
+  <text x="509.2" y="238.5" text-anchor="middle" style="font: 600 12px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #FF6B35;">held-out eval</text>
+  <text x="32" y="140" style="font: 400 17px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #9DA7B3;">Turns a pull request into an explainable review order.</text><text x="32" y="166" style="font: 400 17px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #9DA7B3;">Parses the diff, follows reverse imports, finds exposed</text><text x="32" y="192" style="font: 400 17px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #9DA7B3;">routes and tests, and names uncertainty out loud.</text>
+  <rect x="32.0" y="220" width="100.0" height="28" rx="14" fill="#121923" stroke="#1D2633"/><text x="43.0" y="238.5" style="font: 500 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;">TypeScript</text><rect x="140.0" y="220" width="76.6" height="28" rx="14" fill="#121923" stroke="#1D2633"/><text x="151.0" y="238.5" style="font: 500 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;">Next.js</text><rect x="224.6" y="220" width="139.0" height="28" rx="14" fill="#121923" stroke="#1D2633"/><text x="235.6" y="238.5" style="font: 500 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;">static analysis</text>
+  <text x="568" y="62" text-anchor="end" style="font: 500 20px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #3A4452;">&#8599;</text>
+</g>
+<rect x=".5" y=".5" width="599" height="271" rx="16" fill="none" stroke="#1D2633"/>
+</svg>
