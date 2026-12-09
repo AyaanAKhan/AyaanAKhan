@@ -1,16 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for reading.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="A pixel cat chases a laser dot across the page. Thanks for stopping by.">
 <defs>
-  <linearGradient id="l" x1="0" x2="1">
-    <stop offset="0" stop-color="#FF6B35" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#FF6B35" stop-opacity=".7"/>
-    <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
-  </linearGradient>
   <style>
-    .sweep { animation: sw 4s ease-in-out infinite; }
-    @keyframes sw { 0% { transform: translateX(-700px); } 100% { transform: translateX(700px); } }
+    .run { animation: run 11s linear infinite; }
+    @keyframes run { from { transform: translateX(-294px); } to { transform: translateX(1414px); } }
+    .fa { animation: fa .36s steps(1) infinite; }
+    .fb { animation: fb .36s steps(1) infinite; }
+    @keyframes fa { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes fb { 0% { opacity: 0; } 50% { opacity: 1; } }
+    .bob { animation: bob .36s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+    .laser { animation: zig 1.3s ease-in-out infinite; }
+    @keyframes zig { 0%,100% { transform: translate(0,0); } 25% { transform: translate(30px,-26px); } 50% { transform: translate(-10px,-8px); } 75% { transform: translate(24px,6px); } }
+    .paw { opacity: 0; animation: paw 11s linear infinite; }
+    @keyframes paw { 0% { opacity: .55; } 30% { opacity: 0; } 100% { opacity: 0; } }
   </style>
 </defs>
-  <line x1="0" y1="30" x2="1200" y2="30" stroke="#8B949E" stroke-opacity=".2"/>
-  <rect class="sweep" x="350" y="29" width="500" height="2" fill="url(#l)"/>
-  <text x="600.0" y="68" text-anchor="middle" style="font: 400 13px 'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; fill: #8B949E;">thanks for scrolling <tspan fill="#FF6B35">/</tspan> Newark, NJ <tspan fill="#FF6B35">/</tspan> signal over noise</text>
+  <text x="600.0" y="54" text-anchor="middle" style="font: 500 24px 'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #8B949E;">thanks for stopping by</text>
+  <line x1="0" y1="151" x2="1200" y2="151" stroke="#8B949E" stroke-opacity=".25" stroke-width="2"/>
+  <g class="paw" style="animation-delay:2.05s" transform="translate(40 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:2.50s" transform="translate(110 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:2.95s" transform="translate(180 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:3.40s" transform="translate(250 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:3.85s" transform="translate(320 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:4.31s" transform="translate(390 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:4.76s" transform="translate(460 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:5.21s" transform="translate(530 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:5.66s" transform="translate(600 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:6.11s" transform="translate(670 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:6.56s" transform="translate(740 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:7.01s" transform="translate(810 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:7.46s" transform="translate(880 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:7.91s" transform="translate(950 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:8.36s" transform="translate(1020 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:8.81s" transform="translate(1090 170)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g><g class="paw" style="animation-delay:9.26s" transform="translate(1160 164)" fill="#A3ADBA"><ellipse cx="0" cy="4" rx="5" ry="4"/><circle cx="-5" cy="-3" r="2"/><circle cx="0" cy="-5" r="2"/><circle cx="5" cy="-3" r="2"/></g>
+  <g class="run">
+    <g transform="translate(284 110)">
+      <g class="laser"><circle r="11" fill="#FF5A5A" opacity=".25"/><circle r="5" fill="#FF5A5A"/></g>
+    </g>
+    <g transform="translate(0 80)">
+      <g class="bob">
+        <rect x="112" y="0" width="7" height="7" fill="#FFA657"/><rect x="133" y="0" width="7" height="7" fill="#FFA657"/><rect x="112" y="7" width="28" height="7" fill="#FFA657"/><rect x="0" y="14" width="14" height="7" fill="#FFA657"/><rect x="105" y="14" width="21" height="7" fill="#FFA657"/><rect x="126" y="14" width="7" height="7" fill="#1A1F26"/><rect x="133" y="14" width="14" height="7" fill="#FFA657"/><rect x="7" y="21" width="7" height="7" fill="#FFA657"/><rect x="105" y="21" width="42" height="7" fill="#FFA657"/><rect x="147" y="21" width="7" height="7" fill="#FF8FA3"/><rect x="7" y="28" width="140" height="7" fill="#FFA657"/><rect x="14" y="35" width="28" height="7" fill="#FFA657"/><rect x="42" y="35" width="7" height="7" fill="#D97B33"/><rect x="49" y="35" width="21" height="7" fill="#FFA657"/><rect x="70" y="35" width="7" height="7" fill="#D97B33"/><rect x="77" y="35" width="21" height="7" fill="#FFA657"/><rect x="98" y="35" width="7" height="7" fill="#D97B33"/><rect x="105" y="35" width="35" height="7" fill="#FFA657"/><rect x="21" y="42" width="119" height="7" fill="#FFA657"/><rect x="21" y="49" width="112" height="7" fill="#FFA657"/>
+        <g class="fa"><rect x="21" y="56" width="7" height="7" fill="#FFA657"/><rect x="42" y="56" width="7" height="7" fill="#FFA657"/><rect x="98" y="56" width="7" height="7" fill="#FFA657"/><rect x="119" y="56" width="7" height="7" fill="#FFA657"/><rect x="21" y="63" width="7" height="7" fill="#FFA657"/><rect x="42" y="63" width="7" height="7" fill="#FFA657"/><rect x="98" y="63" width="7" height="7" fill="#FFA657"/><rect x="119" y="63" width="7" height="7" fill="#FFA657"/></g>
+        <g class="fb"><rect x="28" y="56" width="14" height="7" fill="#FFA657"/><rect x="105" y="56" width="14" height="7" fill="#FFA657"/><rect x="28" y="63" width="14" height="7" fill="#FFA657"/><rect x="105" y="63" width="14" height="7" fill="#FFA657"/></g>
+      </g>
+    </g>
+  </g>
 </svg>
